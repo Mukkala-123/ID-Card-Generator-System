@@ -1,0 +1,8 @@
+swetha,123
+manisha,123
+manisha,9
+manisha,1234,manisha@gmail.com,9876543211
+ravi@aurora,raviaurora,ravikanth@aurora.edu.in,9247448766
+manisha,2005,mukkalamanisha@gmail.com,7842794025
+manisha,0987,mukkalamanisha@gmail.com,9876543212
+manisha,123456,mukkalamanisha@gmail.com,7842794025
